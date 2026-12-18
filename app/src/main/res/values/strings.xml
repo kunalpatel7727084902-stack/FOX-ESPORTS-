@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">FOX-ESPORTS</string>
+    <string name="nav_home">Tournaments</string>
+    <string name="nav_rooms">Rooms</string>
+    <string name="nav_maps">Maps</string>
+    <string name="nav_standings">Standings</string>
+    <string name="tagline">FOX-ESPORTS Tournament Hub</string>
+    <string name="alpine_removed_notice">Alpine map removed from pool</string>
+    <string name="alpine_blocked_error">Alpine is removed from this tournament pool. Choose another map or a custom name.</string>
+    <string name="room_copied">Room details copied to clipboard</string>
+    <string name="broadcast_copied">Broadcast message copied</string>
+    <string name="room_id_copied">Room ID copied</string>
+    <string name="password_copied">Password copied</string>
+    <string name="share_room_chooser">Broadcast Room Details</string>
+    <string name="share_standings_chooser">Share Points Table</string>
+    <string name="cd_hero_banner">FFI Tourney esports arena stage</string>
+    <string name="cd_copy_room_id">Copy room ID</string>
+    <string name="cd_copy_password">Copy password</string>
+    <string name="cd_toggle_password">Show or hide password</string>
+    <string name="cd_generate_password">Generate random password</string>
+    <string name="cd_share_broadcast">Broadcast room details</string>
+    <string name="cd_edit_room">Edit room details</string>
+    <string name="cd_delete_tournament">Delete tournament</string>
+    <string name="cd_add_tournament">Create tournament</string>
+    <string name="cd_add_match">Add match</string>
+    <string name="cd_add_team">Add squad</string>
+    <string name="cd_back">Navigate back</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "FOX-ESPORTS",
+  "description": "FOX-ESPORTS Free Fire India tournament organizer: Sunday 8 matches, Daily 5 matches, 6 rooms/match (Bermuda, NeXTerra, Purgatory, Solara, Kalahari + Random, no Alpine), ₹30 UPI entry, ₹80/₹60/₹50 prizes, and custom Room ID/Password broadcasts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
